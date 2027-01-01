@@ -238,13 +238,17 @@
   .travel-free svg{width:14px;height:14px;flex-shrink:0;}
   .travel-note{font-size:0.86rem;color:var(--ink-faint);margin-top:4px;}
 
-  /* ---------- Références : marquee clients + carrousel vidéo ---------- */
-  .clients-marquee{overflow:hidden;background:var(--blue-pale);border-radius:var(--radius-m);padding:16px 0;margin-bottom:40px;}
-  .clients-track{display:inline-flex;gap:40px;white-space:nowrap;padding-left:40px;animation:clients-scroll 24s linear infinite;}
-  .clients-track a{font-family:'Unbounded',sans-serif;font-weight:600;font-size:0.98rem;color:var(--blue-deep);text-decoration:none;}
-  .clients-track a[aria-disabled="true"]{color:var(--ink-faint);pointer-events:none;}
-  @keyframes clients-scroll{from{transform:translateX(0);}to{transform:translateX(-50%);}}
-  @media(prefers-reduced-motion:reduce){.clients-track{animation:none;}}
+  /* ---------- Bande déroulante des tarifs ---------- */
+  .price-band{display:block;overflow:hidden;background:var(--ink);color:var(--white);text-decoration:none;padding:11px 0;font-size:0.88rem;}
+  .price-track{display:flex;width:max-content;animation:price-scroll 90s linear infinite;}
+  .price-band:hover .price-track,.price-band:focus-visible .price-track{animation-play-state:paused;}
+  .price-group{display:flex;flex:none;list-style:none;margin:0;padding:0;white-space:nowrap;}
+  .price-group li::after{content:"/";margin:0 26px;opacity:0.4;}
+  .price-group b{font-weight:600;margin-right:6px;}
+  @keyframes price-scroll{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+  @media(prefers-reduced-motion:reduce){.price-track{animation:none;}}
+
+  /* ---------- Références : carrousel vidéo ---------- */
 
   .reel-intro{font-size:0.95rem;color:var(--ink-faint);margin-bottom:20px;max-width:64ch;}
   .reel-carousel{display:flex;gap:18px;overflow-x:auto;padding-bottom:14px;scroll-snap-type:x mandatory;}
@@ -353,6 +357,41 @@
   </div>
 </header>
 
+<!-- ============ BANDE DES TARIFS ============
+     Si un prix change, le modifier dans les 4 listes identiques (boucle sans coupure) et dans la section Offres. -->
+<a class="price-band" href="#offres" aria-label="Voir les offres et les tarifs">
+  <div class="price-track">
+    <ul class="price-group">
+      <li><b>Prestation X</b> dès 390 € TTC</li>
+      <li><b>Prestation Y</b> dès 590 € TTC</li>
+      <li><b>Mission C</b> 349 € TTC / mois</li>
+      <li><b>Mission B</b> 549 € TTC / mois</li>
+      <li><b>Mission A</b> 890 € TTC / mois</li>
+    </ul>
+    <ul class="price-group" aria-hidden="true">
+      <li><b>Prestation X</b> dès 390 € TTC</li>
+      <li><b>Prestation Y</b> dès 590 € TTC</li>
+      <li><b>Mission C</b> 349 € TTC / mois</li>
+      <li><b>Mission B</b> 549 € TTC / mois</li>
+      <li><b>Mission A</b> 890 € TTC / mois</li>
+    </ul>
+    <ul class="price-group" aria-hidden="true">
+      <li><b>Prestation X</b> dès 390 € TTC</li>
+      <li><b>Prestation Y</b> dès 590 € TTC</li>
+      <li><b>Mission C</b> 349 € TTC / mois</li>
+      <li><b>Mission B</b> 549 € TTC / mois</li>
+      <li><b>Mission A</b> 890 € TTC / mois</li>
+    </ul>
+    <ul class="price-group" aria-hidden="true">
+      <li><b>Prestation X</b> dès 390 € TTC</li>
+      <li><b>Prestation Y</b> dès 590 € TTC</li>
+      <li><b>Mission C</b> 349 € TTC / mois</li>
+      <li><b>Mission B</b> 549 € TTC / mois</li>
+      <li><b>Mission A</b> 890 € TTC / mois</li>
+    </ul>
+  </div>
+</a>
+
 <!-- ============ HERO ============ -->
 <section class="hero" id="top">
   <div class="wrap hero-grid">
@@ -411,33 +450,30 @@
   </div>
 </section>
 
+<!-- ============ PROOF ============ -->
+<div class="proof">
+  <div class="wrap proof-inner">
+    <p class="proof-label">Déjà produit pour :</p>
+    <ul class="proof-list">
+      <li>Délirium Café<small>Bar, +20 000 abonnés</small></li>
+      <li>Skalys Business School<small>École, B2B et B2C</small></li>
+      <li>Studio by Adoss<small>Salon de coiffure</small></li>
+      <li>Aquarium Studio<small>Vidéo virale</small></li>
+      <li>Wokys<small>Street food thaïlandaise</small></li>
+      <li>Black Crown Luxury<small>Location de voitures</small></li>
+    </ul>
+  </div>
+</div>
+
 <!-- ============ RÉFÉRENCES ============ -->
 <section id="references">
   <div class="wrap">
     <div class="section-head">
       <h2>Ce que ce système a déjà produit</h2>
-      <p class="lead">Plusieurs collaborations, plusieurs secteurs. Les extraits ci-dessous s'enrichissent au fil des missions.</p>
+      <p class="lead">Plusieurs collaborations, plusieurs secteurs.</p>
     </div>
 
-    <!-- Bande déroulante des entreprises déjà accompagnées (liste dupliquée pour la boucle sans coupure) -->
-    <div class="clients-marquee" aria-label="Entreprises déjà accompagnées">
-      <div class="clients-track">
-        <a href="https://www.instagram.com/deliriumcafecompiegne/" target="_blank" rel="noopener">Délirium Café Compiègne</a>
-        <a href="https://www.instagram.com/skalysbusiness.school/" target="_blank" rel="noopener">Skalys Business School</a>
-        <a href="https://www.tiktok.com/@studio_byadoss" target="_blank" rel="noopener">Studio by Adoss</a>
-        <a href="https://www.tiktok.com/@aquariumstudio_lille/video/7559628584638287126" target="_blank" rel="noopener">Aquarium Studio</a>
-        <a href="https://www.instagram.com/wokys_60/" target="_blank" rel="noopener">Wokys</a>
-        <a href="https://www.tiktok.com/@blackcrown.luxury" target="_blank" rel="noopener">Black Crown Luxury</a>
-        <a href="https://www.instagram.com/deliriumcafecompiegne/" target="_blank" rel="noopener">Délirium Café Compiègne</a>
-        <a href="https://www.instagram.com/skalysbusiness.school/" target="_blank" rel="noopener">Skalys Business School</a>
-        <a href="https://www.tiktok.com/@studio_byadoss" target="_blank" rel="noopener">Studio by Adoss</a>
-        <a href="https://www.tiktok.com/@aquariumstudio_lille/video/7559628584638287126" target="_blank" rel="noopener">Aquarium Studio</a>
-        <a href="https://www.instagram.com/wokys_60/" target="_blank" rel="noopener">Wokys</a>
-        <a href="https://www.tiktok.com/@blackcrown.luxury" target="_blank" rel="noopener">Black Crown Luxury</a>
-      </div>
-    </div>
-
-    <p class="reel-intro">Un aperçu des productions, à enrichir mission après mission.</p>
+    <p class="reel-intro">Un aperçu des productions.</p>
     <!-- Pour ajouter une vidéo : dupliquer un bloc <article class="reel-slide"> ci-dessous,
          changer le nom du fichier dans src="videos/..." et le lien vers la publication d'origine,
          puis renseigner les 4 chiffres (vues, commentaires, likes, engagement). -->
@@ -549,21 +585,6 @@
     </div>
   </div>
 </section>
-
-<!-- ============ PROOF ============ -->
-<div class="proof">
-  <div class="wrap proof-inner">
-    <p class="proof-label">Déjà produit pour :</p>
-    <ul class="proof-list">
-      <li>Délirium Café<small>Bar, +20 000 abonnés</small></li>
-      <li>Skalys Business School<small>École, B2B et B2C</small></li>
-      <li>Studio by Adoss<small>Salon de coiffure</small></li>
-      <li>Aquarium Studio<small>Vidéo virale</small></li>
-      <li>Wokys<small>Street food thaïlandaise</small></li>
-      <li>Black Crown Luxury<small>Location de voitures</small></li>
-    </ul>
-  </div>
-</div>
 
 <!-- ============ MARCHÉ ============ -->
 <section class="market" id="marche">
@@ -800,7 +821,7 @@
       </div>
     </div>
 
-    <p class="offers-note">Tarifs indicatifs hors taxes. Sur les prestations en one shot, les frais de déplacement ne sont pas compris dans le prix, ils sont ajoutés par la suite. Sur les missions mensuelles, les frais de déplacement sont offerts. LinkedIn n'est pas inclus par défaut, mais peut être ajouté selon le besoin de l'entreprise. Le budget publicitaire éventuel (Meta Ads, TikTok Ads) reste entre vos mains.</p>
+    <p class="offers-note">Tarifs indicatifs toutes taxes comprises (TTC). TVA non applicable, art. L. 233-3 du CIBS (ancien art. 293 B du CGI). Sur les prestations en one shot, les frais de déplacement ne sont pas compris dans le prix, ils sont ajoutés par la suite. Sur les missions mensuelles, les frais de déplacement sont offerts. LinkedIn n'est pas inclus par défaut, mais peut être ajouté selon le besoin de l'entreprise. Le budget publicitaire éventuel (Meta Ads, TikTok Ads) reste entre vos mains.</p>
   </div>
 </section>
 
