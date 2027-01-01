@@ -262,7 +262,8 @@
   .reel-thumb[aria-disabled="true"]{cursor:default;}
   .reel-thumb .play{width:42px;height:42px;fill:rgba(255,255,255,0.85);}
   .reel-label{margin-top:12px;font-size:0.84rem;color:var(--ink-faint);text-align:center;}
-  .reel-stats{margin-top:10px;display:grid;gap:4px;}
+  /* Statistiques masquées tant que les chiffres sont vides : remplacer display:none par display:grid pour les afficher */
+  .reel-stats{margin-top:10px;display:none;gap:4px;}
   .reel-stats li{display:flex;justify-content:space-between;gap:10px;font-size:0.8rem;color:var(--ink-soft);}
   .reel-stats li b{font-family:'Unbounded',sans-serif;font-weight:600;color:var(--ink);}
 
@@ -342,10 +343,10 @@
   <div class="wrap nav">
     <a href="#top" class="logo"><img src="logo-ygency.png" alt="Ygency"></a>
     <nav class="nav-links">
+      <a href="#references">Références</a>
       <a href="#pourquoi">Pourquoi externaliser</a>
       <a href="#systeme">Le système</a>
       <a href="#offres">Offres</a>
-      <a href="#references">Références</a>
       <a href="#faq">FAQ</a>
     </nav>
     <a href="#contact" class="btn btn-primary">Nous écrire</a>
@@ -407,6 +408,145 @@
 
       <a href="#offres" class="btn btn-accent">Voir les offres</a>
     </aside>
+  </div>
+</section>
+
+<!-- ============ RÉFÉRENCES ============ -->
+<section id="references">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Ce que ce système a déjà produit</h2>
+      <p class="lead">Plusieurs collaborations, plusieurs secteurs. Les extraits ci-dessous s'enrichissent au fil des missions.</p>
+    </div>
+
+    <!-- Bande déroulante des entreprises déjà accompagnées (liste dupliquée pour la boucle sans coupure) -->
+    <div class="clients-marquee" aria-label="Entreprises déjà accompagnées">
+      <div class="clients-track">
+        <a href="https://www.instagram.com/deliriumcafecompiegne/" target="_blank" rel="noopener">Délirium Café Compiègne</a>
+        <a href="https://www.instagram.com/skalysbusiness.school/" target="_blank" rel="noopener">Skalys Business School</a>
+        <a href="https://www.tiktok.com/@studio_byadoss" target="_blank" rel="noopener">Studio by Adoss</a>
+        <a href="https://www.tiktok.com/@aquariumstudio_lille/video/7559628584638287126" target="_blank" rel="noopener">Aquarium Studio</a>
+        <a href="https://www.instagram.com/wokys_60/" target="_blank" rel="noopener">Wokys</a>
+        <a href="https://www.tiktok.com/@blackcrown.luxury" target="_blank" rel="noopener">Black Crown Luxury</a>
+        <a href="https://www.instagram.com/deliriumcafecompiegne/" target="_blank" rel="noopener">Délirium Café Compiègne</a>
+        <a href="https://www.instagram.com/skalysbusiness.school/" target="_blank" rel="noopener">Skalys Business School</a>
+        <a href="https://www.tiktok.com/@studio_byadoss" target="_blank" rel="noopener">Studio by Adoss</a>
+        <a href="https://www.tiktok.com/@aquariumstudio_lille/video/7559628584638287126" target="_blank" rel="noopener">Aquarium Studio</a>
+        <a href="https://www.instagram.com/wokys_60/" target="_blank" rel="noopener">Wokys</a>
+        <a href="https://www.tiktok.com/@blackcrown.luxury" target="_blank" rel="noopener">Black Crown Luxury</a>
+      </div>
+    </div>
+
+    <p class="reel-intro">Un aperçu des productions, à enrichir mission après mission.</p>
+    <!-- Pour ajouter une vidéo : dupliquer un bloc <article class="reel-slide"> ci-dessous,
+         changer le nom du fichier dans src="videos/..." et le lien vers la publication d'origine,
+         puis renseigner les 4 chiffres (vues, commentaires, likes, engagement). -->
+    <div class="reel-carousel">
+      <!-- Bloc masqué : pas de vidéo pour Délirium Café
+      <article class="reel-slide">
+        <a class="reel-thumb" href="#" aria-disabled="true"><svg class="play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></a>
+        <p class="reel-label">Délirium Café</p>
+        <ul class="reel-stats">
+          <li><span>Vues</span><b>—</b></li>
+          <li><span>Commentaires</span><b>—</b></li>
+          <li><span>Likes</span><b>—</b></li>
+          <li><span>Engagement</span><b>—</b></li>
+        </ul>
+      </article>
+      -->
+      <article class="reel-slide">
+        <a class="reel-thumb" href="https://www.instagram.com/skalysbusiness.school/" target="_blank" rel="noopener">
+          <video src="videos/skalysbusinessschool-1.mp4" muted loop playsinline autoplay style="width:100%;height:100%;object-fit:cover;border-radius:14px;"></video>
+        </a>
+        <p class="reel-label">Skalys Business School</p>
+        <ul class="reel-stats">
+          <li><span>Vues</span><b>—</b></li>
+          <li><span>Commentaires</span><b>—</b></li>
+          <li><span>Likes</span><b>—</b></li>
+          <li><span>Engagement</span><b>—</b></li>
+        </ul>
+      </article>
+      <article class="reel-slide">
+        <a class="reel-thumb" href="https://www.instagram.com/studio_byadoss/" target="_blank" rel="noopener">
+          <video src="videos/studiobyadoss-1.mp4" muted loop playsinline autoplay style="width:100%;height:100%;object-fit:cover;border-radius:14px;"></video>
+        </a>
+        <p class="reel-label">Studio by Adoss</p>
+        <ul class="reel-stats">
+          <li><span>Vues</span><b>—</b></li>
+          <li><span>Commentaires</span><b>—</b></li>
+          <li><span>Likes</span><b>—</b></li>
+          <li><span>Engagement</span><b>—</b></li>
+        </ul>
+      </article>
+      <!-- Bloc masqué : pas encore de vidéo pour Aquarium Studio
+      <article class="reel-slide">
+        <a class="reel-thumb" href="#" aria-disabled="true"><svg class="play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></a>
+        <p class="reel-label">Aquarium Studio</p>
+        <ul class="reel-stats">
+          <li><span>Vues</span><b>—</b></li>
+          <li><span>Commentaires</span><b>—</b></li>
+          <li><span>Likes</span><b>—</b></li>
+          <li><span>Engagement</span><b>—</b></li>
+        </ul>
+      </article>
+      -->
+      <article class="reel-slide">
+        <a class="reel-thumb" href="https://www.instagram.com/wokys_60/" target="_blank" rel="noopener">
+          <video src="videos/wokys-1.mp4" muted loop playsinline autoplay style="width:100%;height:100%;object-fit:cover;border-radius:14px;"></video>
+        </a>
+        <p class="reel-label">Wokys</p>
+        <ul class="reel-stats">
+          <li><span>Vues</span><b>—</b></li>
+          <li><span>Commentaires</span><b>—</b></li>
+          <li><span>Likes</span><b>—</b></li>
+          <li><span>Engagement</span><b>—</b></li>
+        </ul>
+      </article>
+      <article class="reel-slide">
+        <a class="reel-thumb" href="https://www.tiktok.com/@blackcrown.luxury/" target="_blank" rel="noopener">
+          <video src="videos/blackcrownluxury-1.mp4" muted loop playsinline autoplay style="width:100%;height:100%;object-fit:cover;border-radius:14px;"></video>
+        </a>
+        <p class="reel-label">Black Crown Luxury</p>
+        <ul class="reel-stats">
+          <li><span>Vues</span><b>—</b></li>
+          <li><span>Commentaires</span><b>—</b></li>
+          <li><span>Likes</span><b>—</b></li>
+          <li><span>Engagement</span><b>—</b></li>
+        </ul>
+      </article>
+      <article class="reel-slide">
+        <a class="reel-thumb" href="https://www.instagram.com/Hillston/" target="_blank" rel="noopener">
+          <video src="videos/hillston-1.mp4" muted loop playsinline autoplay style="width:100%;height:100%;object-fit:cover;border-radius:14px;"></video>
+        </a>
+        <p class="reel-label">Hillston</p>
+        <ul class="reel-stats">
+          <li><span>Vues</span><b>—</b></li>
+          <li><span>Commentaires</span><b>—</b></li>
+          <li><span>Likes</span><b>—</b></li>
+          <li><span>Engagement</span><b>—</b></li>
+        </ul>
+      </article>
+    </div>
+
+    <!-- ============ FLYERS (images fixes) ============
+         MODE D'EMPLOI
+         1. Déposer les images dans le dossier "flyers" (à côté de index.html).
+            Noms en minuscules, sans espace ni accent : flyer-delirium-1.jpg
+         2. Pour chaque flyer, ajouter une ligne comme celle-ci à la place d'un carré "Flyer à ajouter" :
+            <a class="flyer" href="flyers/flyer-delirium-1.jpg" target="_blank" rel="noopener"><img src="flyers/flyer-delirium-1.jpg" alt="Flyer Délirium Café" loading="lazy"></a>
+         3. Nombre de colonnes : changer "cols-3" en "cols-2" ou "cols-4" sur la ligne <div class="flyers-grid ...">
+            (sur téléphone, l'affichage passe toujours à 2 colonnes)
+         4. Supprimer les carrés "Flyer à ajouter" qui restent. -->
+    <h3 class="flyers-title">Flyers et visuels</h3>
+    <p class="reel-intro">Des visuels fixes réalisés pour les commerces accompagnés : posts, carrousels et flyers.</p>
+    <div class="flyers-grid cols-3">
+      <a class="flyer" href="flyers/flyer-podor-1.JPG" target="_blank" rel="noopener"><img src="flyers/flyer-podor-1.JPG" alt="Flyer Podor" loading="lazy"></a>
+      <a class="flyer" href="flyers/flyer-poppies-2.JPG" target="_blank" rel="noopener"><img src="flyers/flyer-poppies-2.JPG" alt="Flyer Poppies Pizza" loading="lazy"></a>
+      <a class="flyer" href="flyers/flyer-skalys-1.JPG" target="_blank" rel="noopener"><img src="flyers/flyer-skalys-1.JPG" alt="Flyer Skalys Business School" loading="lazy"></a>
+      <a class="flyer" href="flyers/flyer-podor-2.JPG" target="_blank" rel="noopener"><img src="flyers/flyer-podor-2.JPG" alt="Flyer Podor" loading="lazy"></a>
+      <a class="flyer" href="flyers/flyer-poppies-1.JPG" target="_blank" rel="noopener"><img src="flyers/flyer-poppies-1.JPG" alt="Flyer Poppies Pizza" loading="lazy"></a>
+      <a class="flyer" href="flyers/flyer-skalys-2.JPG" target="_blank" rel="noopener"><img src="flyers/flyer-skalys-2.JPG" alt="Flyer Skalys Business School" loading="lazy"></a>
+    </div>
   </div>
 </section>
 
@@ -664,143 +804,6 @@
   </div>
 </section>
 
-<!-- ============ RÉFÉRENCES ============ -->
-<section id="references">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Ce que ce système a déjà produit</h2>
-      <p class="lead">Plusieurs collaborations, plusieurs secteurs. Les extraits ci-dessous s'enrichissent au fil des missions.</p>
-    </div>
-
-    <!-- Bande déroulante des entreprises déjà accompagnées (liste dupliquée pour la boucle sans coupure) -->
-    <div class="clients-marquee" aria-label="Entreprises déjà accompagnées">
-      <div class="clients-track">
-        <a href="https://www.instagram.com/deliriumcafecompiegne/" target="_blank" rel="noopener">Délirium Café Compiègne</a>
-        <a href="https://www.instagram.com/skalysbusiness.school/" target="_blank" rel="noopener">Skalys Business School</a>
-        <a href="https://www.tiktok.com/@studio_byadoss" target="_blank" rel="noopener">Studio by Adoss</a>
-        <a href="https://www.tiktok.com/@aquariumstudio_lille/video/7559628584638287126" target="_blank" rel="noopener">Aquarium Studio</a>
-        <a href="https://www.instagram.com/wokys_60/" target="_blank" rel="noopener">Wokys</a>
-        <a href="https://www.tiktok.com/@blackcrown.luxury" target="_blank" rel="noopener">Black Crown Luxury</a>
-        <a href="https://www.instagram.com/deliriumcafecompiegne/" target="_blank" rel="noopener">Délirium Café Compiègne</a>
-        <a href="https://www.instagram.com/skalysbusiness.school/" target="_blank" rel="noopener">Skalys Business School</a>
-        <a href="https://www.tiktok.com/@studio_byadoss" target="_blank" rel="noopener">Studio by Adoss</a>
-        <a href="https://www.tiktok.com/@aquariumstudio_lille/video/7559628584638287126" target="_blank" rel="noopener">Aquarium Studio</a>
-        <a href="https://www.instagram.com/wokys_60/" target="_blank" rel="noopener">Wokys</a>
-        <a href="https://www.tiktok.com/@blackcrown.luxury" target="_blank" rel="noopener">Black Crown Luxury</a>
-      </div>
-    </div>
-
-    <p class="reel-intro">Un aperçu des productions, à enrichir mission après mission.</p>
-    <!-- Pour ajouter une vidéo : dupliquer un bloc <article class="reel-slide"> ci-dessous,
-         changer le nom du fichier dans src="videos/..." et le lien vers la publication d'origine,
-         puis renseigner les 4 chiffres (vues, commentaires, likes, engagement). -->
-    <div class="reel-carousel">
-      <!-- Bloc masqué : pas de vidéo pour Délirium Café
-      <article class="reel-slide">
-        <a class="reel-thumb" href="#" aria-disabled="true"><svg class="play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></a>
-        <p class="reel-label">Délirium Café</p>
-        <ul class="reel-stats">
-          <li><span>Vues</span><b>—</b></li>
-          <li><span>Commentaires</span><b>—</b></li>
-          <li><span>Likes</span><b>—</b></li>
-          <li><span>Engagement</span><b>—</b></li>
-        </ul>
-      </article>
-      -->
-      <article class="reel-slide">
-        <a class="reel-thumb" href="https://www.instagram.com/skalysbusiness.school/" target="_blank" rel="noopener">
-          <video src="videos/skalysbusinessschool-1.mp4" muted loop playsinline autoplay style="width:100%;height:100%;object-fit:cover;border-radius:14px;"></video>
-        </a>
-        <p class="reel-label">Skalys Business School</p>
-        <ul class="reel-stats">
-          <li><span>Vues</span><b>—</b></li>
-          <li><span>Commentaires</span><b>—</b></li>
-          <li><span>Likes</span><b>—</b></li>
-          <li><span>Engagement</span><b>—</b></li>
-        </ul>
-      </article>
-      <article class="reel-slide">
-        <a class="reel-thumb" href="https://www.instagram.com/studio_byadoss/" target="_blank" rel="noopener">
-          <video src="videos/studiobyadoss-1.mp4" muted loop playsinline autoplay style="width:100%;height:100%;object-fit:cover;border-radius:14px;"></video>
-        </a>
-        <p class="reel-label">Studio by Adoss</p>
-        <ul class="reel-stats">
-          <li><span>Vues</span><b>—</b></li>
-          <li><span>Commentaires</span><b>—</b></li>
-          <li><span>Likes</span><b>—</b></li>
-          <li><span>Engagement</span><b>—</b></li>
-        </ul>
-      </article>
-      <article class="reel-slide">
-        <a class="reel-thumb" href="#" aria-disabled="true"><svg class="play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></a>
-        <p class="reel-label">Aquarium Studio</p>
-        <ul class="reel-stats">
-          <li><span>Vues</span><b>—</b></li>
-          <li><span>Commentaires</span><b>—</b></li>
-          <li><span>Likes</span><b>—</b></li>
-          <li><span>Engagement</span><b>—</b></li>
-        </ul>
-      </article>
-      <article class="reel-slide">
-        <a class="reel-thumb" href="https://www.instagram.com/wokys_60/" target="_blank" rel="noopener">
-          <video src="videos/wokys-1.mp4" muted loop playsinline autoplay style="width:100%;height:100%;object-fit:cover;border-radius:14px;"></video>
-        </a>
-        <p class="reel-label">Wokys</p>
-        <ul class="reel-stats">
-          <li><span>Vues</span><b>—</b></li>
-          <li><span>Commentaires</span><b>—</b></li>
-          <li><span>Likes</span><b>—</b></li>
-          <li><span>Engagement</span><b>—</b></li>
-        </ul>
-      </article>
-      <article class="reel-slide">
-        <a class="reel-thumb" href="https://www.tiktok.com/@blackcrown.luxury/" target="_blank" rel="noopener">
-          <video src="videos/blackcrownluxury-1.mp4" muted loop playsinline autoplay style="width:100%;height:100%;object-fit:cover;border-radius:14px;"></video>
-        </a>
-        <p class="reel-label">Black Crown Luxury</p>
-        <ul class="reel-stats">
-          <li><span>Vues</span><b>—</b></li>
-          <li><span>Commentaires</span><b>—</b></li>
-          <li><span>Likes</span><b>—</b></li>
-          <li><span>Engagement</span><b>—</b></li>
-        </ul>
-      </article>
-      <article class="reel-slide">
-        <a class="reel-thumb" href="https://www.instagram.com/Hillston/" target="_blank" rel="noopener">
-          <video src="videos/hillston-1.mp4" muted loop playsinline autoplay style="width:100%;height:100%;object-fit:cover;border-radius:14px;"></video>
-        </a>
-        <p class="reel-label">Hillston</p>
-        <ul class="reel-stats">
-          <li><span>Vues</span><b>—</b></li>
-          <li><span>Commentaires</span><b>—</b></li>
-          <li><span>Likes</span><b>—</b></li>
-          <li><span>Engagement</span><b>—</b></li>
-        </ul>
-      </article>
-    </div>
-
-    <!-- ============ FLYERS (images fixes) ============
-         MODE D'EMPLOI
-         1. Déposer les images dans le dossier "flyers" (à côté de index.html).
-            Noms en minuscules, sans espace ni accent : flyer-delirium-1.jpg
-         2. Pour chaque flyer, ajouter une ligne comme celle-ci à la place d'un carré "Flyer à ajouter" :
-            <a class="flyer" href="flyers/flyer-delirium-1.jpg" target="_blank" rel="noopener"><img src="flyers/flyer-delirium-1.jpg" alt="Flyer Délirium Café" loading="lazy"></a>
-         3. Nombre de colonnes : changer "cols-3" en "cols-2" ou "cols-4" sur la ligne <div class="flyers-grid ...">
-            (sur téléphone, l'affichage passe toujours à 2 colonnes)
-         4. Supprimer les carrés "Flyer à ajouter" qui restent. -->
-    <h3 class="flyers-title">Flyers et visuels</h3>
-    <p class="reel-intro">Des visuels fixes réalisés pour les commerces accompagnés : posts, carrousels et flyers.</p>
-    <div class="flyers-grid cols-3">
-      <a class="flyer" href="flyers/flyer-podor-1.JPG" target="_blank" rel="noopener"><img src="flyers/flyer-podor-1.JPG" alt="Flyer Podor" loading="lazy"></a>
-      <a class="flyer" href="flyers/flyer-poppies-2.JPG" target="_blank" rel="noopener"><img src="flyers/flyer-poppies-2.JPG" alt="Flyer Poppies Pizza" loading="lazy"></a>
-      <a class="flyer" href="flyers/flyer-skalys-1.JPG" target="_blank" rel="noopener"><img src="flyers/flyer-skalys-1.JPG" alt="Flyer Skalys Business School" loading="lazy"></a>
-      <a class="flyer" href="flyers/flyer-podor-2.JPG" target="_blank" rel="noopener"><img src="flyers/flyer-podor-2.JPG" alt="Flyer Podor" loading="lazy"></a>
-      <a class="flyer" href="flyers/flyer-poppies-1.JPG" target="_blank" rel="noopener"><img src="flyers/flyer-poppies-1.JPG" alt="Flyer Poppies Pizza" loading="lazy"></a>
-      <a class="flyer" href="flyers/flyer-skalys-2.JPG" target="_blank" rel="noopener"><img src="flyers/flyer-skalys-2.JPG" alt="Flyer Skalys Business School" loading="lazy"></a>
-    </div>
-  </div>
-</section>
-
 <!-- ============ FAQ ============ -->
 <section id="faq">
   <div class="wrap">
@@ -873,10 +876,10 @@
       <div>
         <h4>Navigation</h4>
         <ul>
+          <li><a href="#references">Références</a></li>
           <li><a href="#pourquoi">Pourquoi externaliser</a></li>
           <li><a href="#systeme">Le système</a></li>
           <li><a href="#offres">Offres</a></li>
-          <li><a href="#references">Références</a></li>
           <li><a href="#faq">FAQ</a></li>
         </ul>
       </div>
