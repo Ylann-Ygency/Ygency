@@ -64,7 +64,9 @@
     backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:14px 0;
   }
   .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;}
-  .logo img{height:34px;width:auto;display:block;}
+  /* Le PNG a de grandes marges vides : on n'affiche que la zone du dessin */
+  .logo{display:block;flex:none;width:101px;height:48px;overflow:hidden;}
+  .logo img{width:181px;height:181px;max-width:none;margin:-64px 0 0 -35px;display:block;}
   .back{font-size:0.92rem;font-weight:600;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:6px;}
   .back:hover{color:var(--blue);}
 

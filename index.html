@@ -109,10 +109,11 @@
     border-bottom:1px solid var(--line);
   }
   .nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px 0;}
-  .logo{display:inline-flex;align-items:center;text-decoration:none;}
-  .logo img{height:34px;width:auto;display:block;}
-  .logo-footer{display:inline-block;}
-  .logo-footer img{height:58px;width:auto;display:block;}
+  /* Le PNG a de grandes marges vides : on n'affiche que la zone du dessin */
+  .logo{display:block;flex:none;width:101px;height:48px;overflow:hidden;text-decoration:none;}
+  .logo img{width:181px;height:181px;max-width:none;margin:-64px 0 0 -35px;display:block;}
+  .logo-footer{display:block;width:161px;height:76px;overflow:hidden;}
+  .logo-footer img{width:287px;height:287px;max-width:none;margin:-102px 0 0 -56px;display:block;}
   .nav-links{display:flex;gap:26px;font-size:0.93rem;font-weight:500;}
   .nav-links a{text-decoration:none;color:var(--ink-soft);}
   .nav-links a:hover{color:var(--blue);}
@@ -331,6 +332,7 @@
     .flyers-grid,.flyers-grid.cols-2,.flyers-grid.cols-3,.flyers-grid.cols-4{grid-template-columns:repeat(2,1fr);gap:12px;}
     section{padding:64px 0;}
     .wrap{padding:0 20px;}
+    .nav{padding:10px 20px;}
     .stats{grid-template-columns:1fr;}
     .sys-grid{grid-template-columns:1fr;}
     .foot-grid{grid-template-columns:1fr;}
@@ -458,7 +460,7 @@
     <ul class="proof-list">
       <li>Délirium Café<small>Bar, +20 000 abonnés</small></li>
       <li>Skalys Business School <span class="city">(Compiègne 60)</span><small>École, B2B et B2C</small></li>
-      <li>Studio by Adoss<small>Salon de coiffure</small></li>
+      <li>Studio by Adoss <span class="city">(Compiègne 60)</span><small>Salon de coiffure</small></li>
       <li>Aquarium Studio<small>Vidéo virale</small></li>
       <li>Wokys <span class="city">(Compiègne 60)</span><small>Street food thaïlandaise</small></li>
       <li>Black Crown Luxury <span class="city">(Paris 75)</span><small>Location de voitures</small></li>
@@ -508,7 +510,7 @@
         <a class="reel-thumb" href="https://www.instagram.com/studio_byadoss/" target="_blank" rel="noopener">
           <video src="videos/studiobyadoss-1.mp4" muted loop playsinline autoplay style="width:100%;height:100%;object-fit:cover;border-radius:14px;"></video>
         </a>
-        <p class="reel-label">Studio by Adoss</p>
+        <p class="reel-label">Studio by Adoss<br>(Compiègne 60)</p>
         <ul class="reel-stats">
           <li><span>Vues</span><b>—</b></li>
           <li><span>Commentaires</span><b>—</b></li>
@@ -768,7 +770,7 @@
         <h3>C</h3>
         <p class="aud">Mission mensuelle avec community management</p>
         <p class="price">349 €<small> TTC / mois</small></p>
-        <p class="travel-free"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 10.5l3.5 3.5L15 7" stroke="currentColor" stroke-width="2.4"/></svg>Déplacement offert jusqu'à 30 km, devis au-delà</p>
+        <p class="travel-free"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 10.5l3.5 3.5L15 7" stroke="currentColor" stroke-width="2.4"/></svg>Déplacement offert jusqu'à 30 km de Compiègne, devis au-delà</p>
         <p class="desc">Une journée de tournage par mois et la gestion quotidienne de vos pages.</p>
         <details class="plan-more">
           <summary>Voir plus</summary>
@@ -788,7 +790,7 @@
         <h3>B</h3>
         <p class="aud">Mission mensuelle avec community management</p>
         <p class="price">549 €<small> TTC / mois</small></p>
-        <p class="travel-free"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 10.5l3.5 3.5L15 7" stroke="currentColor" stroke-width="2.4"/></svg>Déplacement offert jusqu'à 30 km, devis au-delà</p>
+        <p class="travel-free"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 10.5l3.5 3.5L15 7" stroke="currentColor" stroke-width="2.4"/></svg>Déplacement offert jusqu'à 30 km de Compiègne, devis au-delà</p>
         <p class="desc">Un volume de contenu plus large, toujours sur une seule journée de tournage par mois.</p>
         <details class="plan-more">
           <summary>Voir plus</summary>
@@ -807,7 +809,7 @@
         <h3>A</h3>
         <p class="aud">Mission mensuelle avec community management</p>
         <p class="price">890 €<small> TTC / mois</small></p>
-        <p class="travel-free"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 10.5l3.5 3.5L15 7" stroke="currentColor" stroke-width="2.4"/></svg>Déplacement offert jusqu'à 30 km, devis au-delà</p>
+        <p class="travel-free"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 10.5l3.5 3.5L15 7" stroke="currentColor" stroke-width="2.4"/></svg>Déplacement offert jusqu'à 30 km de Compiègne, devis au-delà</p>
         <p class="desc">Le format le plus complet, réparti sur deux journées de tournage dans le mois.</p>
         <details class="plan-more">
           <summary>Voir plus</summary>
@@ -823,7 +825,7 @@
       </div>
     </div>
 
-    <p class="offers-note">Tarifs indicatifs toutes taxes comprises (TTC). TVA non applicable, art. L. 233-3 du CIBS (ancien art. 293 B du CGI). Sur les prestations en one shot, les frais de déplacement ne sont pas compris dans le prix, ils sont ajoutés par la suite. Sur les missions mensuelles, les frais de déplacement sont offerts jusqu'à 30 km ; au-delà, un devis est à prévoir. LinkedIn n'est pas inclus par défaut, mais peut être ajouté selon le besoin de l'entreprise. Le budget publicitaire éventuel (Meta Ads, TikTok Ads) reste entre vos mains.</p>
+    <p class="offers-note">Tarifs indicatifs toutes taxes comprises (TTC). TVA non applicable, art. L. 233-3 du CIBS (ancien art. 293 B du CGI). Sur les prestations en one shot, les frais de déplacement ne sont pas compris dans le prix, ils sont ajoutés par la suite. Sur les missions mensuelles, les frais de déplacement sont offerts jusqu'à 30 km autour de Compiègne ; au-delà, un devis est à prévoir. LinkedIn n'est pas inclus par défaut, mais peut être ajouté selon le besoin de l'entreprise. Le budget publicitaire éventuel (Meta Ads, TikTok Ads) reste entre vos mains.</p>
   </div>
 </section>
 
